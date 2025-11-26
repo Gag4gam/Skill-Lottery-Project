@@ -1,0 +1,3 @@
+To draw a skill just execute the .exe file and a screen should pop up for you to draw a skill.
+
+If you want to add/remove or edit skills, open the skills.text file, in there all skills are listes in the format of: (NUMBER). (NAME OF THE PASSIVE) - (EFFECT). simply add a new skill to the end followign the counting and careful to not use a '-' in the description of your skill or it may break the code :)
